@@ -2,7 +2,7 @@
 
 ## Larkfield Consulting | Threat Hunting Investigation
 
-**Tools:** Microsoft Defender Advanced Hunting (KQL), CyberChef, CVE records
+**Tools:** Microsoft Defender, KQL, CVE records
 
 **Investigation window:** 22 October 2026, 21:00 UTC – 23 October 2026, 04:00 UTC
 
